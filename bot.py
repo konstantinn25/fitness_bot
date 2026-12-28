@@ -1,5 +1,6 @@
 import asyncio
 import logging
+import sys
 from config import TOKEN
 from aiogram import Bot, Dispatcher
 from aiogram.filters import Command, CommandObject
@@ -545,7 +546,8 @@ async def main():
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s | %(levelname)s | %(message)s",
-        datefmt="%Y-%m-%d %H:%M:%S"
+        datefmt="%Y-%m-%d %H:%M:%S",
+        stream=sys.stdout
     )
 
     await init_db()
