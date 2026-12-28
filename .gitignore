@@ -1,0 +1,21 @@
+# Виртуальное окружение
+.venv/
+
+# Переменные окружения
+.env
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# База данных SQLite
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Файлы macOS
+.DS_Store
+
+# Настройки PyCharm
+.idea/
