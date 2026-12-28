@@ -1,0 +1,14 @@
+.venv/
+.env
+.env.example
+.git/
+.gitignore
+.idea/
+__pycache__/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+.DS_Store
+README.md
